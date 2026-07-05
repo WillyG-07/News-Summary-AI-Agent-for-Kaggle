@@ -53,13 +53,6 @@ pytest -q
 ```
 A basic test verifies that the synthesiser returns cards with the required fields (`id`, `title`, `summary`, `details`, `url`, `published`, `category`).
 
-## Submission Checklist
-- [x] **Code repository** (public on GitHub).
-- [x] **Write‑up** – this README.
-- [x] **Video demo** – record a terminal session running the CLI and showing the JSON output.
-- [ ] **Hosted demo (optional)** – you may provide a Colab notebook that runs the CLI.
-
-Feel free to customize the CLI arguments or extend the curators for additional news sources.
 
 # News-Summary Agent — User Guide
 
