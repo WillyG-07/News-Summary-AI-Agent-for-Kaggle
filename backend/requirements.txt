@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+google-adk
+feedparser
+python-dotenv
+googlesearch-python
+fastmcp
+mcp
